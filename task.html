@@ -1,13 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="./task.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mehr Kutubxonasi</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="task.css" />
 </head>
 <body>
+  <div class="container">
+    <div class="header_wrapper">
+        <h3> <i class="fa-solid fa-book" style="color: #4626e8;"></i>Mehr Kutubxonasi</h3>
+        <div class="cornerhead">
+            <button>Manzil</button>
+            <button>Hissa qo'shish</button>
+            <button>Zarur kitoblar</button>
+            <button>Statistika</button>
+        </div>
+    </div>
+    <div class="main_wrapper">
+        <h1>Kutubxona Statistikasi</h1>
+        <button>To'liq ko'rish</button>
+        <div class="icon_wrapper">
+            <div class="icons">
+                <img src="./assets/girl.png" alt="">
+                <h1><strong>9,166</strong></h1>
+                <h2>Kitobxonlar</h2>
+            </div>
+
+            <div class="icons">
+                <img src="./assets/book.png" alt="">
+                <h1><strong>9,166</strong></h1>
+                <h2></h2>
+            </div>
+
+            <div class="icons">
+                <i class="fa-solid fa-square-check" style="color: #20851e;"></i>
+                <h1><strong>9,166</strong></h1>
+                <h2>Kitobxonlar</h2>
+            </div>
+
+            <div class="icons">
+                <img src="./assets/books.png" alt="">
+                <h1><strong>9,166</strong></h1>
+                <h2>Kitobxonlar</h2>
+            </div>
+        </div>
+        <div class="book_wrapper">
+            <div class="icon"> 
+                <i class="fa-brands fa-pagelines"></i>
+            </div>
+            <img id="book" src="" alt="Error not found the image">
+            <div class="icon_wrapper">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+            <a href="https://hilolnashr.uz/">Hilol Nashr</a>
+            <p id="book_name"></p>
+            <p id="book_price"></p>
+            <input type="number">
+            <button id="order"> Savatchaga qo'shish</button>
+            <div class="icon_wrapper">
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-repeat"></i>
+            </div>
+            <div class="icon_wrapper">
+                <i class="fa-solid fa-money-bill" id="order">Xarid</i>
+                <i class="fa-solid fa-phone-volume" id="question">Savol</i>
+            </div>
+        </div>
+
+    </div>
     
-    <script src="./task.js"></script>
+  </div>
+  <script src="task.js"></script>
 </body>
 </html>
